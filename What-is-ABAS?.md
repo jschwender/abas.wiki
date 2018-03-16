@@ -1,0 +1,2 @@
+## What is ABAS?
+ABAS is a commercial ERP System from ABAS AG in Karlsruhe, Germany. It follows a server client model with a proprietary object oriented data base. The application can be modified via FOP scripting language or with Java programming. FOP is simple and easy but not suited for complicated things as it works with jumps to labels and no functions or objects.
